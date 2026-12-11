@@ -6,6 +6,21 @@
 
 ![8 帧预览，由这个移植版渲染](preview.png)
 
+## 新片：Syntonic Automaton
+
+同一套渲染器与审美下的一部 30 秒黑白机器人短片：
+
+- [成片 MP4](syntonic-automaton/syntonic-automaton.mp4)
+- [关键帧 contact sheet](syntonic-automaton/contact_sheet.png)
+- [项目说明、镜头表与构建方式](syntonic-automaton/README.md)
+
+```sh
+cd syntonic-automaton
+./build.sh
+./syntonic-automaton --offscreen --capture=all
+./tools/encode.sh
+```
+
 > **只能自用，不要公开。** 原项目没有许可证文件，默认保留所有权利。这里包含它的音乐、美术、shader，以及由它的源码移植来的代码。详见[许可](#许可)。
 
 ## 状态
@@ -76,6 +91,7 @@
 - **原项目没有许可证。** 默认保留所有权利。`data/` 和 `fx/*.glsl` 是它的文件，原样复制；`*.odin` 由它的源码移植而来，是它的派生作品。所以这个仓库只能用于个人学习，不能公开或再分发。想公开的话，先取得作者的许可。
 - `sokol/` 来自 [floooh/sokol-odin](https://github.com/floooh/sokol-odin)，zlib 许可，原文在 [`sokol/LICENSE`](sokol/LICENSE)。版本对应上游提交 `4669f2b`（2026-11-21）。其中的 sokol 头文件（`sokol/c/`）也是 zlib 许可。
 - `stb_image` 和 `stb_vorbis` 来自 Odin 自带的 vendor 目录。
+- `syntonic-automaton/` 也是原项目的派生作品（渲染器、shader 与审美来自这里），同样只能用于个人学习；它自己的 README 里有单独说明。
 
 ## 没有验证到的
 
